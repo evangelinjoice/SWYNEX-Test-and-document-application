@@ -1,0 +1,5 @@
+test_id,test_case,expected_result,observed_result,status,evidence
+T01,Normal inbound/outbound,Inbound +5 then outbound -3 from opening 10 gives 12,Observed final balance 12,PASS,evidence/test-run.txt
+T02,Insufficient stock,Outbound 5 from balance 4 is rejected; balance stays 4,Rejected; balance unchanged at 4,PASS,evidence/test-run.txt
+T03,Missing ID / zero quantity,Both invalid requests are rejected,Both rejected with IllegalArgumentException,PASS,evidence/test-run.txt
+T04,Concurrent outbound requests,20 simultaneous outbound requests of 4 from 100 leave balance 20,Final balance 20; synchronized operation prevented race condition,PASS,evidence/test-run.txt

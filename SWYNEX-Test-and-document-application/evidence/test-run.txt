@@ -1,0 +1,5 @@
+PASS: normal inbound and outbound movements
+PASS: invalid outbound does not make stock negative
+PASS: missing input and invalid quantity are rejected
+PASS: concurrent outbound movements are atomic
+TOTAL: 4/4 tests passed
